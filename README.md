@@ -1,6 +1,6 @@
 # Assurance qualité d'un site web — skill pour Claude
 
-Un skill pour [Claude](https://claude.ai) (Claude.ai, Claude Code, Claude Desktop) qui applique une **démarche d'assurance qualité et de test logiciel** à n'importe quel site web en développement : exigences testables, plan de test, cas de test, sécurité, fiches d'anomalies et rapport final avec une décision **Validé / Validé avec réserves / Non validé**.
+Un plugin pour Claude (Claude.ai, Claude Desktop, Claude Code) qui applique une **démarche d'assurance qualité et de test logiciel** à n'importe quel site web en développement : exigences testables, plan de test, cas de test, sécurité, fiches d'anomalies et rapport final avec une décision **Validé / Validé avec réserves / Non validé**.
 
 > Un site qui « marche » n'est pas forcément un site de qualité. Ce skill aide Claude à le démontrer, preuves à l'appui.
 
@@ -23,33 +23,13 @@ Règle d'or : Claude ne déclare jamais un test réussi s'il ne l'a pas réellem
 
 ## Installation
 
-### Claude.ai ou Claude Desktop
+Une fois le plugin publié, ajoutez-le depuis le répertoire de plugins de Claude : il fonctionne dans Claude (web, ordinateur et mobile) et dans Claude Code.
 
-Ce dépôt est un plugin Claude qui contient le skill.
+Vous pouvez aussi l'importer vous-même dans Claude :
 
-1. Sur cette page GitHub, cliquez sur **Code → Download ZIP**.
-2. Dans Claude, ouvrez **Plugins → Add → Upload plugin** et importez le zip tel quel, sans le décompresser.
+1. Sur cette page GitHub, cliquez sur **Code**, puis **Download ZIP**.
+2. Dans Claude, ouvrez **Plugins**, puis **Add**, puis **Upload plugin**, et importez le zip tel quel, sans le décompresser.
 3. Le skill est disponible dans vos conversations.
-
-### Claude Code
-
-Copiez le dossier du skill dans vos skills personnels :
-
-```bash
-# macOS / Linux
-git clone https://github.com/Hodson-dev007/skill-assurance-qualite-web.git
-mkdir -p ~/.claude/skills
-cp -r skill-assurance-qualite-web/skills/assurance-qualite-site-web ~/.claude/skills/
-```
-
-```powershell
-# Windows (PowerShell)
-git clone https://github.com/Hodson-dev007/skill-assurance-qualite-web.git
-New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse skill-assurance-qualite-web\skills\assurance-qualite-site-web "$HOME\.claude\skills\"
-```
-
-Pour un seul projet, copiez-le plutôt dans `.claude/skills/` à la racine du projet.
 
 ## Exemples de demandes
 
@@ -64,10 +44,8 @@ Le skill répond en français ; le code et les identifiants restent en anglais.
 
 ## Structure
 
-```
-.claude-plugin/plugin.json                   # la fiche du plugin
-skills/assurance-qualite-site-web/SKILL.md   # le skill
-```
+- `.claude-plugin/plugin.json` : la fiche du plugin.
+- `skills/assurance-qualite-site-web/SKILL.md` : le skill.
 
 ## Données
 
