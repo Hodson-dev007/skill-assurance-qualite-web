@@ -25,9 +25,11 @@ Règle d'or : Claude ne déclare jamais un test réussi s'il ne l'a pas réellem
 
 ### Claude.ai ou Claude Desktop
 
-1. Téléchargez [`dist/assurance-qualite-site-web.zip`](dist/assurance-qualite-site-web.zip).
-2. Ouvrez **Paramètres → Capacités → Skills** (ou **Customize → Skills** selon la version) et importez le zip.
-3. Activez le skill.
+Ce dépôt est un plugin Claude qui contient le skill.
+
+1. Sur cette page GitHub, cliquez sur **Code → Download ZIP**.
+2. Dans Claude, ouvrez **Plugins → Add → Upload plugin** et importez le zip tel quel, sans le décompresser.
+3. Le skill est disponible dans vos conversations.
 
 ### Claude Code
 
@@ -63,9 +65,13 @@ Le skill répond en français ; le code et les identifiants restent en anglais.
 ## Structure
 
 ```
+.claude-plugin/plugin.json                   # la fiche du plugin
 skills/assurance-qualite-site-web/SKILL.md   # le skill
-dist/assurance-qualite-site-web.zip           # archive prête à importer dans Claude.ai
 ```
+
+## Données
+
+Le plugin ne contient que des instructions en texte (Markdown et JSON). Il n'exécute aucun script, n'envoie aucune donnée à un service externe, ne se connecte à aucun serveur et ne stocke rien. Le skill rappelle aussi de ne jamais transmettre de données réelles ou de secrets à un outil externe pendant les tests.
 
 ## Crédits
 

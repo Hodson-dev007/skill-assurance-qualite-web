@@ -1,0 +1,10 @@
+{
+  "name": "assurance-qualite-site-web",
+  "displayName": "Assurance qualité site web",
+  "version": "1.0.0",
+  "description": "Plan, check and validate the quality of a website in development, in French: QA plan, requirements, test cases, security, bug reports and a go/no-go test report, based on ISO/IEC 25010, ISTQB and IEEE 829.",
+  "author": { "name": "Hodson-dev007", "url": "https://github.com/Hodson-dev007" },
+  "homepage": "https://github.com/Hodson-dev007/skill-assurance-qualite-web",
+  "license": "MIT",
+  "keywords": ["qa", "testing", "quality-assurance", "istqb", "iso-25010", "french"]
+}
