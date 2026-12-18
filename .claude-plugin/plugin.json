@@ -1,8 +1,8 @@
 {
   "name": "assurance-qualite-site-web",
   "displayName": "Assurance qualité site web",
-  "icon": "./.claude-plugin/icon.png",
-  "version": "1.0.2",
+  "icon": ".claude-plugin/icon.svg",
+  "version": "1.0.1",
   "description": "Plan, check and validate the quality of a website in development, in French: QA plan, requirements, test cases, security, bug reports and a go/no-go test report, based on ISO/IEC 25010, ISTQB and IEEE 829.",
   "author": {
     "name": "Hodson-dev007",
